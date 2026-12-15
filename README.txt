@@ -1,4 +1,4 @@
-##  WINDOWS SYSTEM & NETWORK INSPECTOR
+## WINDOWS SYSTEM & NETWORK INSPECTOR
 
 Product: Windows System & Network Inspector
 Version: 1.0.0
@@ -6,7 +6,7 @@ Architecture: Windows x64
 Distribution: Portable, self-contained executable
 Mode: Read-only
 
-### OVERVIEW
+###OVERVIEW
 
 Windows System & Network Inspector is a read-only desktop utility for viewing
 selected system and network information from the Windows computer on which it
@@ -16,7 +16,7 @@ The application is intended for Windows 10 and Windows 11, 64-bit (x64).
 The published build is self-contained and does not require a separate .NET
 runtime installation.
 
-### FEATURES
+###FEATURES
 
 - Overview of collected system and network information.
 - System information, including Windows, hardware, memory, and storage details.
@@ -27,7 +27,7 @@ runtime installation.
 - Manual refresh of collected information.
 - Copying selected summaries and exporting a local diagnostic report.
 
-### READ-ONLY AND PRIVACY
+###READ-ONLY AND PRIVACY
 
 This release is designed for inspection only.
 - It does not provide controls to change network, firewall, or system settings.
@@ -42,7 +42,7 @@ does not necessarily indicate a fault.
 
 The Diagnostics tab reports collection warnings and errors where available.
 
-### HOW TO RUN
+###HOW TO RUN
 
 1. Extract the ZIP package to a folder on the Windows computer.
 2. Open the extracted WInspector-1.0.0 folder.
@@ -52,7 +52,7 @@ The Diagnostics tab reports collection warnings and errors where available.
 
 Do not run the executable directly from inside the ZIP file.
 
-### SYSTEM REQUIREMENTS
+###SYSTEM REQUIREMENTS
 
 - Windows 10 or Windows 11, 64-bit (x64).
 - A standard Windows user account is sufficient for normal operation.
@@ -60,7 +60,7 @@ Do not run the executable directly from inside the ZIP file.
 - No separate .NET runtime installation is required for this self-contained
   release.
 
-### SUPPORT AND LIMITATIONS
+###SUPPORT AND LIMITATIONS
 
 This release reports information exposed by Windows and the available hardware
 and network interfaces. It is not a network diagnostic scanner, security
@@ -70,7 +70,7 @@ If a value is shown as unavailable, review the Diagnostics tab. Adapter
 statistics and configuration details can vary by adapter, driver, and Windows
 version.
 
-#### LICENCE
+####LICENCE
 
 No licence terms are included in this package. All rights and permissions
 remain with muthunguclintn@gmail.com.
